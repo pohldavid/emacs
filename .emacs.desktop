@@ -1,0 +1,31 @@
+;; -*- mode: emacs-lisp; lexical-binding:t; coding: utf-8-emacs; -*-
+;; --------------------------------------------------------------------------
+;; Desktop File for Emacs
+;; --------------------------------------------------------------------------
+;; Created Wed Dec 31 16:03:09 2025
+;; Desktop file format version 208
+;; Emacs version 29.3
+
+;; Global section:
+(setq desktop-saved-frameset [frameset 1 (26965 40349 441244 749000) (desktop . "208") "dave@bella-vista-mini" nil nil ((((minibuffer . t) (undecorated) (override-redirect) (font . "-PfEd-DejaVu Sans Mono-regular-normal-normal-*-17-*-*-*-m-0-iso10646-1") (border-width . 0) (internal-border-width . 0) (child-frame-border-width) (right-divider-width . 0) (bottom-divider-width . 0) (vertical-scroll-bars . right) (horizontal-scroll-bars) (foreground-color . "#ECEFF4") (background-color . "#2E3440") (mouse-color . "black") (border-color . "black") (screen-gamma) (line-spacing) (left-fringe . 8) (right-fringe . 8) (no-special-glyphs) (scroll-bar-foreground) (scroll-bar-background) (menu-bar-lines . 1) (tab-bar-lines . 0) (tool-bar-lines . 1) (title) (wait-for-wm . t) (tool-bar-position . top) (inhibit-double-buffering) (icon-type . t) (auto-raise) (auto-lower) (cursor-type . box) (scroll-bar-width . 16) (scroll-bar-height . 16) (alpha) (alpha-background) (no-focus-on-map) (no-accept-focus) (fullscreen) (visibility . t) (use-frame-synchronization) (skip-taskbar) (z-group) (display-type . color) (background-mode . dark) (cursor-color . "#81A1C1") (font-parameter) (sticky) (shaded) (environment) (dnd-root-window-position) (last-focus-update . t) (frameset--id . "FFAC-4603-707C-8BA2") (frameset--mini t . t) (modeline . t) (unsplittable) (icon-name) (display . ":0") (explicit-name) (height . 44) (width . 158) (left . 2208) (top + -7)) ((min-height . 4) (min-width . 10) (min-height-ignore . 2) (min-width-ignore . 6) (min-height-safe . 1) (min-width-safe . 2) (min-pixel-height . 84) (min-pixel-width . 100) (min-pixel-height-ignore . 42) (min-pixel-width-ignore . 60) (min-pixel-height-safe . 21) (min-pixel-width-safe . 20)) leaf (pixel-width . 1612) (pixel-height . 903) (total-width . 161) (total-height . 43) (normal-height . 1.0) (normal-width . 1.0) (buffer "dgp.org" (selected . t) (hscroll . 0) (fringes 8 8 nil nil) (margins nil) (scroll-bars nil 2 t nil 0 t nil) (vscroll . 0) (dedicated) (point . 380) (start . 1)) (prev-buffers ("*scratch*" 1 146))))])
+(setq desktop-missing-file-warning nil)
+(setq tags-file-name nil)
+(setq tags-table-list nil)
+(setq search-ring nil)
+(setq regexp-search-ring nil)
+(setq register-alist nil)
+(setq file-name-history '("/home/dave/.config/emacs" "/home/dave/" "~/Nextcloud/1/arp-scan.csv" "~/Documents/org/dgp.org" "~/Nextcloud/1/arpscan-barn-mini.csv.org" "~/Desktop/arpscan-barn-mini.csv" "~/.config/emacs/init.el" "~/Nextcloud/blender/southbend.blend"))
+
+;; Buffer section -- buffers listed in same order as in buffer list:
+(desktop-create-buffer 208
+  "/home/dave/Documents/org/dgp.org"
+  "dgp.org"
+  'org-mode
+  '(font-lock-mode)
+  380
+  '(258 nil)
+  nil
+  nil
+  '((buffer-display-time 26965 40141 157345 205000) (buffer-file-coding-system . undecided-unix) (truncate-lines . t))
+  '((mark-ring (1041 1042 416 255))))
+
