@@ -8,7 +8,8 @@
  '(cua-mode t)
  '(desktop-save-mode t)
  '(package-selected-packages
-   '(expand-region doom-themes multiple-cursors csv-mode sync-recentf counsel ##)))
+   '(expand-region doom-themes multiple-cursors csv-mode sync-recentf counsel ##))
+ '(save-place-mode t))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
