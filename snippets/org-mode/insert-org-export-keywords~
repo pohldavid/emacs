@@ -1,0 +1,10 @@
+# -*- mode: snippet -*-
+# name: insert-org-export-keywords
+# key: #+T
+# --
+
+#+:Title: ${1: Title}
+#+:Author: ${2: DGP}
+#+:Date: ${3: `format-time-string "%Y-%m-%d"`}
+
+* $0

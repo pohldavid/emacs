@@ -1,0 +1,9 @@
+ls
+echo $shell
+echo $SHELL
+update
+echo $PATH
+sudo apt update
+sudo apt upgrade
+exot
+exit

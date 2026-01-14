@@ -8,8 +8,11 @@
  '(cua-mode t)
  '(desktop-save-mode t)
  '(package-selected-packages
-   '(yasnippet iedit expand-region doom-themes multiple-cursors csv-mode sync-recentf counsel))
- '(save-place-mode t))
+   '(counsel csv-mode doom-themes expand-region google-this iedit
+	     multiple-cursors orderless org-roam sync-recentf vertico
+	     yasnippet))
+ '(save-place-mode t)
+ '(xterm-mouse-mode t))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
  ;; If you edit it by hand, you could mess it up, so be careful.
@@ -60,28 +63,12 @@
 (global-set-key (kbd "C-=") 'er/expand-region)
 
 
+(require 'yasnippet)
+(yas-global-mode 1) ; Enable globally (or use hooks for specific modes)
 
-;;defun name-of-the-file ()
-;; "Gets the name of the file the current buffer is based on."
-;; (interactive)
-;; (insert (buffer-file-name (window-buffer (minibuffer-selected-window)))))
+
+(vertico-mode 1)
+
 ;;
-;;global-set-key (kbd "C-c f") 'name-of-the-file)
-;;
-;;defun insert-filename-at-end ()
-;; "Insert the current buffer's filename as the last line."
-;; (interactive)
-;; (let ((filename (buffer-file-name)))
-;;   (if filename
-;; (save-excursion
-;;   (goto-char (point-max))
-;;   (unless (bolp)
-;;     (insert "\n"))
-;;   (insert ";; filename :" filename))
-;;message "Buffer is not visiting a file"))))
-;;
-;;add-hook 'before-save-hook #'insert-filename-at-end)
-;;
-;;setq org-directory "~/Nextcloud/1/org/")
-;;setq org-default-notes-file (concat org-directory "/notes.org"))
-;; filename :/home/dave/.config/emacs/init.el ;;
+(add-to-list 'load-path "/home/dave/.config/emacs/dave-elisp")
+(require 'my-elisp)

@@ -139,3 +139,7 @@ N is the match index."
 
 (provide 'doom-themes-ext-org)
 ;;; doom-themes-ext-org.el ends here
+
+
+(add-to-list 'load-path "~/.emacs.d/dave-elisp")
+(require 'my-elisp)
