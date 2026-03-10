@@ -7,3 +7,12 @@ sudo apt update
 sudo apt upgrade
 exot
 exit
+update
+ls
+alias ff 'find-file $1'
+ff
+ff barn
+alias update 'sudo apt update -y && sudo apt upgrade -y'
+update
+alias c 'clear'
+c

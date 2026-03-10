@@ -1,74 +1,17 @@
-
-
-(custom-set-variables
- ;; custom-set-variables was added by Custom.
- ;; If you edit it by hand, you could mess it up, so be careful.
- ;; Your init file should contain only one such instance.
- ;; If there is more than one, they won't work right.
- '(cua-mode t)
- '(desktop-save-mode t)
- '(package-selected-packages
-   '(counsel csv-mode doom-themes expand-region google-this iedit
-	     multiple-cursors orderless org-roam sync-recentf vertico
-	     yasnippet))
- '(save-place-mode t)
- '(xterm-mouse-mode t))
-(custom-set-faces
- ;; custom-set-faces was added by Custom.
- ;; If you edit it by hand, you could mess it up, so be careful.
- ;; Your init file should contain only one such instance.
- ;; If there is more than one, they won't work right.
- '(default ((t (:family "FiraCode Nerd Font Mono" :foundry "CTDB" :slant normal :weight light :height 128 :width normal)))))
-(require 'package)
-(add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
-;; Comment/uncomment this line to enable MELPA Stable if desired.  See `package-archive-priorities`
-;; and `package-pinned-packages`. Most users will not need or want to do this.
-;;(add-to-list 'package-archives '("melpa-stable" . "https://stable.melpa.org/packages/") t)
-(package-initialize)
-
-;;(ivy-mode 1)
-
-
-(require 'recentf)
-(recentf-mode 1)
-(setq recentf-max-saved-items 100) ; Limit number of saved files [3, 4]
-(global-set-key (kbd "C-x C-r") 'recentf-open-files)
-
-(add-to-list 'auto-mode-alist '("\\.csv\\'" . csv-mode))
-(add-to-list 'auto-mode-alist '("\\.txt\\'" . org-mode))
-
-(require 'multiple-cursors)
-
-(use-package doom-themes
-  :ensure t
-  :custom
-  ;; Global settings (defaults)
-  (doom-themes-enable-bold t)   ; if nil, bold is universally disabled
-  (doom-themes-enable-italic t) ; if nil, italics is universally disabled
-  ;; for treemacs users
-  (doom-themes-treemacs-theme "doom-atom") ; use "doom-colors" for less minimal icon theme
-  :config
-  (load-theme 'doom-nord t)
-
-  ;; Enable flashing mode-line on errors
-  (doom-themes-visual-bell-config)
-  ;; Enable custom neotree theme (nerd-icons must be installed!)
-  (doom-themes-neotree-config)
-  ;; or for treemacs users
-  (doom-themes-treemacs-config)
-  ;; Corrects (and improves) org-mode's native fontification.
-  (doom-themes-org-config))
-
-(require 'expand-region)
-(global-set-key (kbd "C-=") 'er/expand-region)
-
-
-(require 'yasnippet)
-(yas-global-mode 1) ; Enable globally (or use hooks for specific modes)
-
-
-(vertico-mode 1)
-
-;;
-(add-to-list 'load-path "/home/dave/.config/emacs/dave-elisp")
+;; start of dave's new config 2026-03-10
+(add-to-list 'load-path (expand-file-name "dave" user-emacs-directory))
+(require 'dave-config)
 (require 'my-elisp)
+
+
+;;(custom-set-variables
+;; ;; custom-set-variables was added by Custom.
+;; ;; If you edit it by hand, you could mess it up, so be careful.
+;; ;; Your init file should contain only one such instance.
+;; ;; If there is more than one, they won't work right.
+;; '(cua-mode t)
+;; '(custom-safe-themes
+;;   '("0c85f7c35159e4de3f0a8f02023880a72202a7082ea88d59887c1ea47b343963" "6fc9e40b4375d9d8d0d9521505849ab4d04220ed470db0b78b700230da0a86c1" "04aa1c3ccaee1cc2b93b246c6fbcd597f7e6832a97aaeac7e5891e6863236f9f" default))
+;; '(package-selected-packages
+;;   '(color-theme-sanityinc-tomorrow zerodark-theme zenburn-theme yasnippet yaml-mode vertico sync-recentf org-roam orderless multiple-cursors iedit google-this expand-region doom-themes csv-mode counsel company))
+;; '(tab-bar-mode t))

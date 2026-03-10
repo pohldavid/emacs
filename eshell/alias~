@@ -1,0 +1,2 @@
+alias update sudo apt update -y && sudo apt upgrade -y
+alias ff find-file $1
