@@ -6,5 +6,11 @@
 #+:Title: ${1: Title}
 #+:Author: ${2: DGP}
 #+:Date: ${3:`(format-time-string "%Y-%m-%d")`}
+#+STARTUP: showeverything
+# #+OPTIONS: toc:nil
+#+OPTIONS: html-style:nil
+# #+HTML_HEAD: <link rel="stylesheet" type="text/css" href="style/skeleton.css" />
+#+SETUPFILE: ~/Dropbox/0rg/config/setup.config
+#+EXPORT_FILE_NAME: export/${4: filename.html}
 
 * $0

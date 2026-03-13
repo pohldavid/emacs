@@ -14,13 +14,13 @@
 (add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
 (package-initialize)
 
-(load-theme 'zerodark t)
-(custom-set-faces
- ;; custom-set-faces was added by Custom.
- ;; If you edit it by hand, you could mess it up, so be careful.
- ;; Your init file should contain only one such instance.
- ;; If there is more than one, they won't work right.
- '(default ((t (:family "Fira Code" :foundry "CTDB" :slant normal :weight regular :height 120 :width normal)))))
+;;(load-theme 'zerodark t)
+;;(custom-set-faces
+;; ;; custom-set-faces was added by Custom.
+;; ;; If you edit it by hand, you could mess it up, so be careful.
+;; ;; Your init file should contain only one such instance.
+;; ;; If there is more than one, they won't work right.
+;; '(default ((t (:family "Fira Code" :foundry "CTDB" :slant normal :weight regular :height 120 :width normal)))))
 
 (add-to-list 'auto-mode-alist '("\\.csv\\'" . csv-mode))
 (add-to-list 'auto-mode-alist '("\\.txt\\'" . org-mode))
@@ -56,7 +56,9 @@
 
 (org-babel-do-load-languages
  'org-babel-load-languages
- '((python . t)))
+ '((python . t)
+ (shell . t)
+ ))
 
 ;;(setq python-shell-interpreter "/usr/bin/python3")
 (setq org-babel-python-command "python3")

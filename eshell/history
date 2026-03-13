@@ -16,3 +16,4 @@ alias update 'sudo apt update -y && sudo apt upgrade -y'
 update
 alias c 'clear'
 c
+exit

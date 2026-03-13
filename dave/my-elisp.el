@@ -34,7 +34,7 @@
   "Insert the current date and time."
   (interactive)
   (insert (format-time-string "%H:%M")))
-
+(global-set-key (kbd "C-c t") 'insert-now-timeonly)
 
 
 (provide 'my-elisp)

@@ -3,7 +3,7 @@
  ("/home/dave/Dropbox/"
   (dired-filename . "/home/dave/Dropbox/0rg"))
  ("/home/dave/Dropbox/0rg/"
-  (dired-filename . "/home/dave/Dropbox/0rg/links. org.org"))
+  (dired-filename . "/home/dave/Dropbox/0rg/garage-door-opener.org.txt"))
  ("/home/dave/Dropbox/0rg/bp-weight.org" . 139)
  ("/home/dave/Dropbox/0rg/Journal.org" . 375)
  ("/home/dave/Dropbox/0rg/Expenses.org" . 277)
@@ -13,15 +13,36 @@
  ("/home/dave/Dropbox/0rg/food.org" . 683)
  ("/home/dave/Dropbox/0rg/Mary-Tally-Bowden.org" . 1077)
  ("/home/dave/Dropbox/0rg/2026.org" . 153)
- ("/home/dave/Dropbox/0rg/cattle.org" . 5570)
  ("/home/dave/.config/emacs/init-starting-point.el" . 2210)
  ("/home/dave/.config/emacs/nuc.init.el" . 2384)
- ("/home/dave/.config/emacs/init.el" . 941)
- ("/home/dave/.config/emacs/dave/dave-config.el" . 250)
- ("/home/dave/Dropbox/0rg/cataract.org" . 1620)
+ ("/home/dave/.config/emacs/dave/my-elisp.el" . 787)
+ ("/media/dave/" . 109)
+ ("/home/dave/Dropbox/0rg/machines.org" . 762)
+ ("/home/dave/.config/emacs/snippets/"
+  (dired-filename . "/home/dave/.config/emacs/snippets/org-mode"))
+ ("/home/dave/.config/emacs/snippets/org-mode/"
+  (dired-filename . "/home/dave/.config/emacs/snippets/org-mode/insert-org-export-keywords"))
+ ("/home/dave/Dropbox/0rg/eyedrops-log.org" . 80)
+ ("/home/dave/Desktop/test.html" . 372)
+ ("/home/dave/Dropbox/0rg/config/setup.config" . 900)
+ ("/home/dave/.config/emacs/init.el" . 156)
+ ("/home/dave/.config/emacs/dave/"
+  (dired-filename . "/home/dave/.config/emacs/dave/dave-config.el"))
+ ("/home/dave/.config/emacs/dave/dave-config.el" . 2085)
+ ("/home/dave/Dropbox/0rg/test.org" . 257)
+ ("/home/dave/Dropbox/0rg/shopping-list.org" . 162)
+ ("/home/dave/Dropbox/0rg/cattle.org" . 151)
+ ("/home/dave/Dropbox/0rg/dallas.org" . 169)
+ ("/home/dave/Dropbox/0rg/cataract.org" . 194)
+ ("/home/dave/Dropbox/0rg/+30-30.org~" . 505)
+ ("/home/dave/.config/emacs/snippets/org-mode/insert-org-export-keywords" . 424)
+ ("/home/dave/Downloads/UMD4/" . 1852)
+ ("/home/dave/.config/"
+  (dired-filename . "/home/dave/.config/emacs"))
+ ("/home/dave/.config/emacs/"
+  (dired-filename . "/home/dave/.config/emacs/init.el~~"))
+ ("/usr/share/emacs/29.3/lisp/custom.el.gz" . 3638)
  ("/usr/share/emacs/29.3/lisp/faces.el.gz" . 100464)
- ("/home/dave/Dropbox/0rg/machines.org" . 1056)
- ("/home/dave/Dropbox/0rg/shopping-list.org" . 850)
  ("/home/dave/Sync/emacs/emacs/init.el" . 2385)
  ("/home/dave/esphome/barn/esp32cam/example/example esp32-camera.yaml" . 1006)
  ("/home/dave/Dropbox/0rg/0-list.org.org" . 252)
@@ -31,5 +52,4 @@
  ("/home/dave/Dropbox/0rg/other/2026bank.org" . 4048)
  ("/home/dave/Dropbox/emacs/hyperrefSetupTest.org" . 74)
  ("/home/dave/Nextcloud/1/org/"
-  (dired-filename . "/home/dave/Nextcloud/1/org/Cheatsheet.org~"))
- ("/home/dave/.config/emacs/snippets/org-mode/insert-org-export-keywords" . 173))
+  (dired-filename . "/home/dave/Nextcloud/1/org/Cheatsheet.org~")))
