@@ -21,20 +21,50 @@
 
 ;;add-hook 'before-save-hook #'insert-filename-at-end)
 
-;; my timestamp function
+;; my datetimestamp function
 (defun insert-now-timestamp ()
   "Insert the current date and time."
   (interactive)
   (insert (format-time-string "%Y-%m-%d %H:%M")))
 
-;; Bind it to a key combination, for example C-c i (Control + C, I)
+;; Bind it to a key combination
 (global-set-key (kbd "C-c T") 'insert-now-timestamp)
 
+
+;; my datestamp function
+(defun insert-now-date ()
+  "Insert the current date."
+  (interactive)
+  (insert (format-time-string "%Y-%m-%d")))
+
+;; Bind it to a key combination
+(global-set-key (kbd "C-c d") 'insert-now-date)
+
+
+;; my timestamp function
 (defun insert-now-timeonly ()
   "Insert the current date and time."
   (interactive)
   (insert (format-time-string "%H:%M")))
+;; Bind it to a key combination
 (global-set-key (kbd "C-c t") 'insert-now-timeonly)
+
+(defun dave-eye-drops (eye drop)
+  "Record eye drops with preset choices for EYE and DROP."
+  (interactive (list
+                (completing-read "Eye: " '("O.D.(right)" "O.S.(left)") nil t)
+                (completing-read "Drop: " '("Prednisone" "Moxifloxacin") nil t)))
+  (insert (format "| %s %s %s\n" 
+                  (format-time-string "%H:%M") 
+                  eye 
+                  drop)))
+;; Bind it to a key combination
+(global-set-key (kbd "C-c e") 'dave-eye-drops)
+
+
+
+
+
 
 
 (provide 'my-elisp)

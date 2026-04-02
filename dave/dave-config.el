@@ -1,71 +1,78 @@
-;; recent files
-(require 'recentf)
-(recentf-mode 1)
-(setq recentf-max-saved-items 100) ; Limit number of saved files [3, 4]
-(global-set-key (kbd "C-x C-r") 'recentf-open-files)
-
-(cua-mode t)
-(desktop-save-mode t)
-(save-place-mode t)
-(tab-bar-mode t)
-(setq inhibit-startup-screen t)
-
+;;; --- Package Management ---
 (require 'package)
 (add-to-list 'package-archives '("melpa" . "https://melpa.org/packages/") t)
 (package-initialize)
 
-;;(load-theme 'zerodark t)
-;;(custom-set-faces
-;; ;; custom-set-faces was added by Custom.
-;; ;; If you edit it by hand, you could mess it up, so be careful.
-;; ;; Your init file should contain only one such instance.
-;; ;; If there is more than one, they won't work right.
-;; '(default ((t (:family "Fira Code" :foundry "CTDB" :slant normal :weight regular :height 120 :width normal)))))
+(unless (package-installed-p 'use-package)
+  (package-refresh-contents)
+  (package-install 'use-package))
+(require 'use-package)
+(setq use-package-always-ensure t) ; Saves you from typing :ensure t everywhere
 
-(add-to-list 'auto-mode-alist '("\\.csv\\'" . csv-mode))
-(add-to-list 'auto-mode-alist '("\\.txt\\'" . org-mode))
+;;; --- UI & Visuals ---
+(setq inhibit-startup-screen t)
+(show-paren-mode 1)
+(tab-bar-mode 1)
+(global-hl-line-mode 1)
+(global-auto-revert-mode 1)
 
-(require 'multiple-cursors)
-(require 'expand-region)
-(global-set-key (kbd "C-=") 'er/expand-region)
-(require 'yasnippet)
-(yas-global-mode 1) ; Enable globally (or use hooks for specific modes)
+(use-package doom-themes
+  :config (load-theme 'doom-dracula t))
 
-(vertico-mode 1)
+(use-package rainbow-delimiters
+  :hook (prog-mode . rainbow-delimiters-mode))
 
-;; location for sunrise-sunset
-(setq calendar-latitude 29.3)
-(setq calendar-longitude -96.9)
-(setq calendar-location-name "Hallettsville, TX")
+(use-package vertico
+  :init (vertico-mode 1))
 
+(use-package beacon
+  :config
+  (beacon-mode 1))
 
-;; Set the default shell program to zsh
-(setq shell-file-name "/bin/zsh") ; Adjust path if necessary
+;;; --- File & Editing Behavior ---
+(cua-mode t)
+(desktop-save-mode 1)
+(save-place-mode 1)
+(add-hook 'text-mode-hook 'turn-on-auto-fill)
+
+(use-package recentf
+  :config
+  (setq recentf-max-saved-items 100)
+  (recentf-mode 1)
+  :bind ("C-x C-r" . recentf-open-files))
+
+(use-package expand-region
+  :bind ("C-=" . er/expand-region))
+
+(use-package multiple-cursors)
+
+(use-package yasnippet
+  :config (yas-global-mode 1))
+
+;;; --- Language & Tools ---
+(setq auto-mode-alist
+      (append '(("\\.csv\\'" . csv-mode)
+                ("\\.txt\\'" . org-mode))
+              auto-mode-alist))
+
+;; Shell (Zsh)
+(setq shell-file-name "/bin/zsh")
 (setq explicit-shell-file-name shell-file-name)
 
-;; Add a mode hook to ensure zsh is run as an interactive, login shell
-(add-hook 'shell-mode-hook (lambda ()
-                             (unless (string-match-p "--interactive" (process-command (get-process "shell")))
-                               (let ((process (get-process "shell")))
-                                 (set-process-command process `(,(car (process-command process)) "--login" "--interactive"))))))
+;; Location
+(setq calendar-latitude 29.3
+      calendar-longitude -96.9
+      calendar-location-name "Hallettsville, TX")
 
-;; Optional: Adjust the prompt regexp if Emacs struggles to detect the prompt
-;; (setq shell-prompt-regexp "^[^#$\n]* [$#] ")
-
-(setq org-html-checkbox-type 'html)
-
-(org-babel-do-load-languages
- 'org-babel-load-languages
- '((python . t)
- (shell . t)
- ))
-
-;;(setq python-shell-interpreter "/usr/bin/python3")
-(setq org-babel-python-command "python3")
-(setq org-confirm-babel-evaluate nil)
+;;; --- Org Mode & Babel ---
+(use-package org
+  :config
+  (setq org-html-checkbox-type 'html
+        org-babel-python-command "python3"
+        org-confirm-babel-evaluate nil)
+  (org-babel-do-load-languages
+   'org-babel-load-languages
+   '((python . t)
+     (shell . t))))
 
 (provide 'dave-config)
-
-
-
-

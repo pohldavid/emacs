@@ -17,3 +17,9 @@ update
 alias c 'clear'
 c
 exit
+echo $SHELL# #+SETUPFILE: ~/Dropbox/0rg/config/setup.config
+ff
+exit
+ssh-copy-id dave@alien.local
+ssh dave@alien.local
+exit
