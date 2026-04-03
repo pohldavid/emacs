@@ -29,6 +29,20 @@
   :config
   (beacon-mode 1))
 
+;;; --- modern looks for org >>> https://elpa.gnu.org/packages/org-modern.html ---
+(use-package org-modern
+  :ensure t
+  :after org
+  :hook (org-mode . org-modern-mode)
+  :custom
+  ;; Optional: Customize individual elements if you prefer the default Org look for some
+  ;; (org-modern-star nil)    ; Keep standard Org stars
+  ;; (org-modern-table nil)   ; Keep standard Org tables
+  (org-modern-keyword nil)) ; Keep standard #+KEYWORDS:
+
+(setq-default line-spacing 0.2) ; Value between 0.1 and 0.4 recommended
+;;; --- end org modern
+
 ;;; --- File & Editing Behavior ---
 (cua-mode t)
 (desktop-save-mode 1)
@@ -48,6 +62,55 @@
 
 (use-package yasnippet
   :config (yas-global-mode 1))
+
+(use-package company
+  :ensure t
+  :init
+  (global-company-mode))
+
+;; Configure Tempel <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+(use-package tempel
+  :bind (("M-+" . tempel-complete) ;; Alternative tempel-expand
+         ("M-*" . tempel-insert))
+
+  :init
+
+  ;; Setup completion at point
+  (defun tempel-setup-capf ()
+    ;; Add the Tempel Capf to `completion-at-point-functions'.  `tempel-expand'
+    ;; only triggers on exact matches. We add `tempel-expand' *before* the main
+    ;; programming mode Capf, such that it will be tried first.
+    (setq-local completion-at-point-functions
+                (cons #'tempel-expand completion-at-point-functions))
+
+    ;; Alternatively use `tempel-complete' if you want to see all matches.  Use
+    ;; a trigger prefix character in order to prevent Tempel from triggering
+    ;; unexpectly.
+    ;; (setq-local corfu-auto-trigger "/"
+    ;;             completion-at-point-functions
+    ;;             (cons (cape-capf-trigger #'tempel-complete ?/)
+    ;;                   completion-at-point-functions))
+  )
+
+  (add-hook 'conf-mode-hook 'tempel-setup-capf)
+  (add-hook 'prog-mode-hook 'tempel-setup-capf)
+  (add-hook 'text-mode-hook 'tempel-setup-capf)
+
+  ;; Optionally make the Tempel templates available to Abbrev,
+  ;; either locally or globally. `expand-abbrev' is bound to C-x '.
+  ;; (add-hook 'prog-mode-hook #'tempel-abbrev-mode)
+  ;; (global-tempel-abbrev-mode)
+)
+
+;; Optional: Add tempel-collection if you want ready-made templates.
+(use-package tempel-collection)
+
+;; Optional: Use the Corfu completion UI
+(use-package corfu
+  :init
+  (global-corfu-mode))
+;; End Configure Tempel <<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<<
+
 
 ;;; --- Language & Tools ---
 (setq auto-mode-alist
