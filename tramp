@@ -1,6 +1,10 @@
-;; -*- emacs-lisp -*- <26/03/29 09:03:46 ~/.config/emacs/tramp>
+;; -*- emacs-lisp -*- <26/05/13 11:32:53 ~/.config/emacs/tramp>
 ;; Tramp connection history.  Don't change this file.
 ;; Run `M-x tramp-cleanup-all-connections' instead.
 
 (((tramp-file-name "cache" nil nil nil nil nil nil)
-  ("tramp-version" "2.6.3-pre")))
+  ("tramp-version" "2.6.3-pre"))
+ ((tramp-file-name "ssh" "dave" nil "nuc.local" nil nil nil)
+  nil)
+ ((tramp-file-name "ssh" "dave" nil "mini.local" nil nil nil)
+  nil))

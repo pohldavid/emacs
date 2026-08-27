@@ -35,7 +35,7 @@
 (defun insert-now-date ()
   "Insert the current date."
   (interactive)
-  (insert (format-time-string "%Y-%m-%d")))
+  (insert (format-time-string "%Y-%m-%d %A")))
 
 ;; Bind it to a key combination
 (global-set-key (kbd "C-c d") 'insert-now-date)
@@ -43,7 +43,7 @@
 
 ;; my timestamp function
 (defun insert-now-timeonly ()
-  "Insert the current date and time."
+  "Insert the current and time."
   (interactive)
   (insert (format-time-string "%H:%M")))
 ;; Bind it to a key combination
@@ -61,10 +61,10 @@
 ;; Bind it to a key combination
 (global-set-key (kbd "C-c e") 'dave-eye-drops)
 
-
-
-
-
+;; insert new day structure for journal entry
+(defalias 'dave-insert-day-heading
+  (kmacro "* SPC C-c d <return> * * SPC T O D O SPC [ / ] <return> - SPC [ SPC ] SPC"))
+(global-set-key (kbd "C-c H") 'dave-insert-day-heading)
 
 
 (provide 'my-elisp)

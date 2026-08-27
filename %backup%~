@@ -1,0 +1,9 @@
+barnmini.raspberryhouse.com {
+	root ./
+	file_server
+	    log {
+        output file /var/log/caddy/caddy.log
+            }
+
+
+}

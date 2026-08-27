@@ -1,0 +1,17 @@
+;; Emacs-W3 HTTP cookies file
+;; Automatically generated file!!! DO NOT EDIT!!!
+
+(setq url-cookie-storage
+ '(("192.168.2.242"
+  [url-cookie "csrftoken" "uAvE1Ik8itLg1VAffMXSgN0cnMAG3UKs" "Tue Jun 15 16:59:47 2027 GMT" "/" "192.168.2.242" nil]))
+)
+(setq url-cookie-secure-storage
+ 'nil)
+
+;; Local Variables:
+;; version-control: never
+;; no-byte-compile: t
+;; coding: utf-8-emacs-unix
+;; End:
+
+;;; cookies ends here

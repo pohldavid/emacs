@@ -137,5 +137,26 @@
    'org-babel-load-languages
    '((python . t)
      (shell . t))))
+;;; ----- org-roam ---
+(use-package org-roam
+  :ensure t
+  :init
+  (setq org-roam-v2-ack t) ; Acknowledge V2 migration (needed for new users)
+  :custom
+  ;; Replace the path below with your preferred notes directory
+  (org-roam-directory (file-truename "~/Dropbox/0rg-roam"))
+  (org-roam-completion-everywhere t)
+  :bind (("C-c n l" . org-roam-buffer-toggle)
+         ("C-c n f" . org-roam-node-find)
+         ("C-c n g" . org-roam-graph)
+         ("C-c n i" . org-roam-node-insert)
+         ("C-c n c" . org-roam-capture)
+         ;; Dailies configuration
+         ("C-c n d" . org-roam-dailies-capture-today))
+  :config
+  ;; If you're using a vertical completion framework, you might want to force from-scratch
+  (org-roam-db-autosync-mode))
+
+
 
 (provide 'dave-config)

@@ -23,3 +23,28 @@ exit
 ssh-copy-id dave@alien.local
 ssh dave@alien.local
 exit
+ls
+exit
+ls
+ls
+mv machines.org other/
+ls
+cd public
+ls
+clear 
+ls
+pwd 
+exit
+ls
+cd site
+ls
+cp header.org ./
+cp header.org ../
+cp index.org ../
+ls
+cd ..
+ls
+cd style/
+ls
+cd ..
+exit
