@@ -56,11 +56,11 @@
  ;; Your init file should contain only one such instance.
  ;; If there is more than one, they won't work right.
  '(cua-mode t)
- '(custom-enabled-themes '(sanityinc-tomorrow-day))
+ '(custom-enabled-themes '(modus-operandi))
  '(custom-safe-themes
    '("720838034f1dd3b3da66f6bd4d053ee67c93a747b219d1c546c41c4e425daf93" "6bdc4e5f585bb4a500ea38f563ecf126570b9ab3be0598bdf607034bb07a8875" "8c7e832be864674c220f9a9361c851917a93f921fedb7717b1b5ece47690c098" default))
  '(package-selected-packages
-   '(nyan-mode ssh org-zettelkasten orgit org-modern beacon doom-themes zerodark-theme zenburn-theme yasnippet yaml-mode vertico sync-recentf rainbow-delimiters org-roam orderless neotree multiple-cursors iedit htmlize google-this expand-region eat csv-mode counsel company color-theme-sanityinc-tomorrow))
+   '(obsidian nyan-mode ssh org-zettelkasten orgit org-modern beacon doom-themes zerodark-theme zenburn-theme yasnippet yaml-mode vertico sync-recentf rainbow-delimiters org-roam orderless neotree multiple-cursors iedit htmlize google-this expand-region eat csv-mode counsel company color-theme-sanityinc-tomorrow))
  '(tab-bar-mode t))
 (custom-set-faces
  ;; custom-set-faces was added by Custom.
@@ -71,3 +71,5 @@
 (put 'upcase-region 'disabled nil)
 
 (setf (cdr (assoc 'file org-link-frame-setup)) 'find-file)
+(global-auto-revert-mode 1)
+(add-to-list 'auto-mode-alist '("\\.md\\'" . org-mode))

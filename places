@@ -1,61 +1,26 @@
 ;;; -*- coding: utf-8; mode: lisp-data -*-
-(("/home/dave/Dropbox/0rg/private/cataract.org" . 7653)
- ("/home/dave/Dropbox/0rg/Moms.org" . 124)
- ("/home/dave/.config/emacs/init.el" . 4856)
- ("/home/dave/.config/emacs/dave/my-elisp.el" . 2081)
- ("/home/dave/Dropbox/0rg/food/food.org" . 196)
- ("/home/dave/Dropbox/other/bp-weight-2026.org" . 427)
- ("/home/dave/Dropbox/other/machines.org" . 4065)
- ("/home/dave/Dropbox/0rg/reference/"
-  (dired-filename . "/home/dave/Dropbox/0rg/reference/command-line.org"))
- ("/home/dave/Dropbox/0rg/reference/command-line.org" . 310)
- ("/home/dave/Dropbox/0rg/food/belize-food.org" . 202)
- ("/home/dave/Dropbox/0rg/checklist.org" . 355)
- ("/home/dave/Dropbox/0rg/kitchen.org" . 772)
- ("/home/dave/.config/rustdesk/RustDesk2.toml" . 15)
- ("/home/dave/Dropbox/0rg/sitemap.org" . 8)
- ("/home/dave/Dropbox/0rg/2026-07-Journal.org" . 360)
- ("/home/dave/Dropbox/0rg/food/"
-  (dired-filename . "/home/dave/Dropbox/0rg/food/mayo.org~"))
- ("/home/dave/Dropbox/0rg/TODOs.org" . 259)
- ("/home/dave/Dropbox/0rg/dallas.org" . 527)
- ("/home/dave/Dropbox/0rg/food/black-yeyed-peas.org" . 520)
- ("/home/dave/Dropbox/0rg/wishlist.org" . 117)
- ("/home/dave/Dropbox/0rg/shopping-list.org" . 984)
- ("/home/dave/Dropbox/0rg/2026-08-Journal.org" . 243)
- ("/home/dave/Dropbox/0rg/"
-  (dired-filename . "/home/dave/Dropbox/0rg/rustdesk.org"))
- ("/home/dave/Dropbox/0rg/Take to Belize.org" . 104)
- ("/home/dave/Dropbox/0rg/rustdesk.org" . 198)
- ("/home/dave/Dropbox/0rg/fence.org" . 438)
- ("/home/dave/Dropbox/0rg/nav.org" . 102)
- ("/home/dave/Dropbox/0rg/vehicle/Marquis.org" . 257)
- ("/home/dave/Dropbox/0rg/NYC.org" . 4018)
+(("/home/dave/.config/rustdesk/RustDesk2.toml" . 15)
+ ("/home/dave/.config/emacs/init.el" . 4884)
+ ("/home/dave/Documents/"
+  (dired-filename . "/home/dave/Documents/bpm_readings_export_11022025_123717.csv"))
+ ("/home/dave/.config/emacs/dave/my-elisp.el" . 753)
+ ("/home/dave/.zshrc" . 5270)
+ ("/home/dave/Dropbox/other/machines.org" . 4256)
+ ("/home/dave/Dropbox/other/bp-weight-2026.org" . 941)
+ ("/home/dave/Documents/October2026/0rg/rustdesk.org" . 445)
+ ("/home/dave/Documents/October2026/List/org-shopping-list.md" . 352)
+ ("/home/dave/Dropbox/"
+  (dired-filename . "/home/dave/Dropbox/nexcess"))
  ("/home/dave/Dropbox/emacs/blender.org" . 226)
- ("/home/dave/Dropbox/0rg/food/red-kidney-beans.org" . 220)
  ("/home/dave/.bash_bookmarks" . 64)
- ("/home/dave/.zshrc" . 6115)
  ("/home/dave/Desktop/core_piper_2026-07-09T14-33-41.536Z.txt" . 88019)
- ("/home/dave/Dropbox/0rg/project/headboard.org" . 702)
- ("/home/dave/Dropbox/0rg/768.org" . 141)
- ("/home/dave/Dropbox/0rg/cattle.org" . 12973)
  ("/home/dave/.config/emacs/dave/dave-config.el" . 1441)
  ("/home/dave/Sync/TODOs.org" . 280)
- ("/home/dave/Dropbox/0rg/barn.org" . 883)
- ("/home/dave/Dropbox/0rg/publishing-setup.org" . 320)
- ("/home/dave/Dropbox/0rg/take-to-texas.org" . 521)
- ("/home/dave/Dropbox/0rg/tailscale.org" . 235)
  ("/home/dave/Dropbox/other/"
   (dired-filename . "/home/dave/Dropbox/other/2025bank.tex"))
  ("/home/dave/.config/emacs/dave/dave-publish.el" . 115)
  ("/home/dave/.config/emacs/"
   (dired-filename . "/home/dave/.config/emacs/init.el~~"))
- ("/home/dave/Dropbox/0rg/static/style/org-html-themes/org/html-theme-bigblow.setup" . 1626)
- ("/home/dave/Dropbox/0rg/project/"
-  (dired-filename . "/home/dave/Dropbox/0rg/project/.."))
- ("/home/dave/Dropbox/0rg/static/"
-  (dired-filename . "/home/dave/Dropbox/0rg/static/images"))
- ("/home/dave/Dropbox/0rg/static/images/" . 39)
  ("/home/dave/.config/emacs/dave/"
   (dired-filename . "/home/dave/.config/emacs/dave/dave-org-publish-project-alist.el"))
  ("/home/dave/.config/emacs/dave/dave-org-publish-project-alist.el" . 642)
@@ -64,11 +29,7 @@
  ("/home/dave/.config/emacs/init.el~" . 414)
  ("/home/dave/Desktop/my-org-site/build-site.el" . 1428)
  ("/home/dave/Desktop/my-org-site/content/index.org" . 621)
- ("/home/dave/Nextcloud/www/hugo.toml" . 905)
- ("/home/dave/Nextcloud/www/content/blog/categories-post.md" . 332)
  ("/home/dave/.config/emacs/init.el.bak" . 1353)
- ("/home/dave/Dropbox/"
-  (dired-filename . "/home/dave/Dropbox/0rg"))
  ("/home/dave/.config/emacs/nuc.init.el" . 2384)
  ("/media/dave/" . 109)
  ("/home/dave/.config/emacs/snippets/"
@@ -76,7 +37,6 @@
  ("/home/dave/.config/emacs/snippets/org-mode/"
   (dired-filename . "/home/dave/.config/emacs/snippets/org-mode/insert-org-export-keywords"))
  ("/home/dave/.config/emacs/snippets/org-mode/insert-org-export-keywords" . 424)
- ("/home/dave/Documents/MyObsidianSyncRemoteVAult/List/Take to Belize.md" . 99)
  ("/home/dave/Desktop/my-org-site/content/notes.org" . 673)
  ("/home/dave/Desktop/"
   (dired-filename . "/home/dave/Desktop/list.org~"))
